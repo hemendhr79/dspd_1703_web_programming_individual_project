@@ -1,0 +1,133 @@
+<!--
+    Student     : HEMENDHRAN A/L SUBRAMANIAM
+    Section     : 37
+    Matric No.  : A25DW0326
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Utilities Hub</title>
+    <link rel="stylesheet" href="css/tools.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <div id="myHeader" class="header">
+        <h1 style="color: white;">Project Web Programming</h1>
+
+        <div class="nav-links">
+            <button onclick="switchPage('Main.html')">Home</button>
+            <button onclick="switchPage('PersonalInfo.html')">Profile</button>
+            <button onclick="switchPage('Tools.html')">Tools</button>
+        </div>
+        <hr>
+    </div>
+
+    <!-- Contents -->
+    <div class="content">
+        <div class="tools-container">
+
+            <!-- Left Sidebar Navigation Menu -->
+            <aside class="tools-sidebar">
+                <button class="side-tab active" onclick="toggleTool('calc-card', this)">🔢 Simple Calculator</button>
+                <button class="side-tab" onclick="toggleTool('tax-card', this)">💰 Income Tax</button>
+                <button class="side-tab" onclick="toggleTool('bmi-card', this)">⚖️ BMI Checker</button>
+                <button class="side-tab" onclick="toggleTool('unit-card', this)">📏 Unit Converter</button>
+            </aside>
+
+            <main class="tools-viewer">
+                <!-- Tool 1: Simple Calculator (Visible by Default) -->
+                <div id="calc-card" class="info-card tool-box active-tool">
+                    <h2>Simple Calculator</h2>
+
+                    <input type="number" id="number1" placeholder="number1">
+                    <input type="number" id="number2" placeholder="number2" style="margin-top: 10px;">
+                    <br>
+
+                    <button onclick="add()" class="btn" style="margin-top: 10px;">+</button>
+                    <button onclick="subtract()" class="btn">-</button>
+                    <button onclick="multiply()" class="btn">×</button>
+                    <button onclick="divide()" class="btn">÷</button>
+                    <br>
+
+                    <p id="calcResult" style="margin-top: 15px; font-weight: bold;"></p>
+                </div>
+
+                <!-- Tool 2: Income Tax Calculator -->
+                <div id="tax-card" class="info-card tool-box">
+                    <h2>Income Tax Calculator</h2>
+
+                    <input type="number" id="income" placeholder="Enter chargeable income (RM)">
+
+                    <button onclick="calculateTax()" class="btn" style="margin-top: 12px;">
+                        Calculate Tax</button>
+
+                    <p id="taxResult" style="margin-top: 12px;"></p>
+
+                    <div class="tax-table-wrap" style="margin-top: 20px;">
+                        <table class="tax-table">
+                            <!-- Note: This Table is from Labskill 3 -->
+                            <thead>
+                                <tr>
+                                    <th>Category</th>
+                                    <th>Chargeable Income</th>
+                                    <th>Calculations (RM)</th>
+                                    <th>Rate %</th>
+                                    <th>Tax (RM)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>A</td><td>0 - 5,000</td><td>On the First 5,000</td><td>0</td><td>0</td></tr>
+                                <tr><td>B</td><td>5,001 - 20,000</td><td>On the First 5,000<br>Next 15,000</td><td>1</td><td>0<br>150</td></tr>
+                                <tr><td>C</td><td>20,001 - 35,000</td><td>On the First 20,000<br>Next 15,000</td><td>3</td><td>150<br>450</td></tr>
+                                <tr><td>D</td><td>35,001 - 50,000</td><td>On the First 35,000<br>Next 15,000</td><td>8</td><td>600<br>1,200</td></tr>
+                                <tr><td>E</td><td>50,001 - 70,000</td><td>On the First 50,000<br>Next 20,000</td><td>13</td><td>1,800<br>2,600</td></tr>
+                                <tr><td>F</td><td>70,001 - 100,000</td><td>On the First 70,000<br>Next 30,000</td><td>21</td><td>4,400<br>6,300</td></tr>
+                                <tr><td>G</td><td>100,001 - 250,000</td><td>On the First 100,000<br>Next 150,000</td><td>24</td><td>10,700<br>36,000</td></tr>
+                                <tr><td>H</td><td>250,001 - 400,000</td><td>On the First 250,000<br>Next 150,000</td><td>24.5</td><td>46,700<br>36,750</td></tr>
+                                <tr><td>I</td><td>400,001 - 600,000</td><td>On the First 400,000<br>Next 200,000</td><td>25</td><td>83,450<br>50,000</td></tr>
+                                <tr><td>J</td><td>600,001 - 1,000,000</td><td>On the First 600,000<br>Next 400,000</td><td>26</td><td>133,450<br>104,000</td></tr>
+                                <tr><td>K</td><td>1,000,001 - 2,000,000</td><td>On the First 1,000,000<br>Next 1,000,000</td><td>28</td><td>237,450<br>280,000</td></tr>
+                                <tr><td>L</td><td>Exceeding 2,000,000</td><td>On the First 2,000,000<br>Next ringgit</td><td>30</td><td>517,450<br>-</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tool 3: BMI Checker -->
+                <div id="bmi-card" class="info-card tool-box">
+                    <h2>BMI Checker</h2>
+                    <input type="number" id="bmiWeight" placeholder="Weight in kg">
+                    <input type="number" id="bmiHeight" placeholder="Height in meters" style="margin-top: 10px;">
+                    <br>
+
+                    <button onclick="calculateBMI()" style="margin-top: 15px;" class="btn">Calculate BMI</button>
+                    <p id="bmiResult" style="margin-top: 15px;"></p>
+                </div>
+
+                <!-- Tool 4: Unit Converter -->
+                <div id="unit-card" class="info-card tool-box">
+                    <h2>Unit Converter</h2>
+                    <input type="number" id="converterInput" placeholder="Enter numerical value">
+
+                    <div style="margin-top: 15px; display: flex; gap: 10px; flex-wrap: wrap;">
+                        <button onclick="convert('cmTom')" class="btn">cm to m</button>
+                        <button onclick="convert('mToCm')" class="btn">m to cm</button>
+                        <button onclick="convert('mToKm')" class="btn">m to km</button>
+                        <button onclick="convert('kmToM')" class="btn">km to m</button>
+                    </div>
+
+                    <p id="unitResult" ></p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/tools.js"></script>
+    <script src="js/functions.js"></script>
+</body>
+</html>

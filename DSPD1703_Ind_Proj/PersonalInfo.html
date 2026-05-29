@@ -1,0 +1,135 @@
+<!--
+    This file is part of the DSPD Web Programming Individual Project
+
+    Student     : HEMENDHRAN A/L SUBRAMANIAM
+    Section     : 37
+    Matric No.  : A25DW0326
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Info</title>
+    <link rel="stylesheet" href="css/personalInfo.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <div id="myHeader" class="header">
+        <h1 style="color: white;">Project Web Programming</h1>
+
+        <div class="nav-links">
+            <button onclick="switchPage('Main.html')">Home</button>
+            <button onclick="switchPage('PersonalInfo.html')">Profile</button>
+            <button onclick="switchPage('Tools.html')">Tools</button>
+        </div>
+        <hr>
+    </div>
+
+    <!-- Contents -->
+    <div class="content">
+        <div class="portfolio-container">
+            <!-- Profile Card-->
+            <header class="profile-card">
+                <div class="header-text">
+                    <h1>HEMENDHRAN A/L SUBRAMANIAM</h1>
+                    <p class="subtitle">Software Engineer, Web Developer, Roblox Game Developer</p>
+
+                    <div class="student-details">
+                        <p><b>Matric No:</b> A25DW0326</p>
+                        <p><b>Program:</b> DSPD Diploma In Computer Science</p>
+                        <p><b>Section:</b> 37</p>
+                    </div>
+
+                    <p class="bio">
+                        I am a fresh Computer Science graduate with a strong foundation in coding,
+                        programming, and problem-solving. I enjoy tackling projects that challenge me to
+                        learn and grow, and I am eager to apply skills in a professional setting.
+                    </p>
+                </div>
+
+                <div class="header-photo"> <img src="img/Selfie.jpg" alt="Profile Photo"> </div>
+            </header>
+
+            <!-- Grid Card -->
+            <div class="grid-layout">
+                <!-- Skills & Interests Card -->
+                <div class="info-card" id="skills_and_interest">
+                    <h2>Skills & Interests</h2>
+
+                    <ul>
+                        <li>C++ Programming</li>
+                        <li>Python Programming</li>
+                        <li>Roblox Game Development</li>
+                        <li>Web Programming</li>
+                    </ul>
+                </div>
+
+                <!-- Education Card -->
+                <div class="info-card" id="education">
+                    <h2>Education</h2>
+
+                    <div class="edu-item">
+                        <span class="year">2025/2029</span>
+                        <p><b>Universiti Teknologi Malaysia (UTM)</b><br>Diploma in Computer Science</p>
+                        <p><b>Universiti Teknologi Malaysia (UTM)</b><br>Bachelor of Computer Science (Software Engineering)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hobbies & Interests Card -->
+            <div class="info-card" style="margin-top: 20px;" id="hobbies_and_interests">
+                <h2>Hobbies & Interests</h2>
+                <ul>
+                    <li style="font-size: 24px;"><b>Roblox Game Development</b></li>
+                        <div style="display: flex; align-items: flex-start; gap: 20px;">
+                            <p style="flex: 1; line-height: 1.5; text-align: justify; color: #9cb3c9;">
+                                I began my journey with Roblox at 11 years old, drawn in by its multiplayer
+                                environment and global community. During my Diploma studies, I transitioned
+                                from a player to a developer by mastering the Luau programming language. At 24,
+                                I developed and published a Skyblock game which has complex
+                                systems such as combat mechanics, player-driven economies, resource grinding,
+                                and modular building. To support advanced players building large-scale
+                                mega-projects, I engineered a custom chunk loading system inspired by
+                                Minecraft, optimizing memory and rendering performance.
+                            </p>
+
+                            <img src="img/SkyBlock.png" alt="SkyBlock_Screenshot" style="width: 500px; height: auto;">
+                        </div>
+
+                    <li style="font-size: 24px;"><b>C++ Programming</b></li>
+                        <div style="display: flex; align-items: flex-start; gap: 20px;">
+                            <img src="img/Cpp_Programming.png" alt="SkyBlock_Screenshot"
+                                style="width: 500px; height: auto; flex: 1;">
+
+                            <p style="line-height: 1.5; text-align: justify; color: #9cb3c9;">
+                                During my Diploma, I learned C++ as part of my course requirements, due to its importance
+                                in high-performance computing and system engineering. Transitioning from
+                                Python's simple syntax to C++'s verbose, manual memory management was
+                                initially a significant challenge. However, through persistent practice and
+                                leveraging AI tools to break down complex concepts, I successfully mastered
+                                the language. To enhance my understanding, I built two solo projects:
+                                <b>Pyctring</b>, a custom string library featuring built-in utility
+                                functions, and <strong>Pyvector</strong>, a custom dynamic array framework
+                                that replicates high-level array behaviors in a low-level environment.
+                            </p>
+                        </div>
+                </ul>
+            </div>
+
+            <div class="info-card" style="margin-top: 20px;" id="my_resume">
+                <h2>My Resume</h2>
+                <div style="display: flex; flex-direction: column; margin-top: 15px;">
+                    <a href="My_Resume.pdf" download class="cv-download-btn" style="color: white; text-decoration: none; margin-left: 24px;"><u>Download CV (PDF)</u></a>
+                    <a href="CV.html" class="cv-view-btn" style="text-decoration: none; margin-top: 10px;">View CV (HTML Version)</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/functions.js"></script>
+</body>
+</html>

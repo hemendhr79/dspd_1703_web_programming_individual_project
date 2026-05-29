@@ -1,0 +1,122 @@
+<!--
+    This file is part of the DSPD Web Programming Individual Project
+
+    Student     : HEMENDHRAN A/L SUBRAMANIAM
+    Section     : 37
+    Matric No.  : A25DW0326
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Hemendhran</title>
+    <!-- Reusing your existing stylesheets to keep the design uniform -->
+    <link rel="stylesheet" href="css/personalInfo.css">
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .cv-container { max-width: 800px;
+                        margin: 40px auto;
+                        padding: 30px;
+                        background: #1e293b; /* Matches your dark theme */
+                        color: #f8fafc;
+                        border-radius: 8px;
+                        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); }
+
+        .cv-section { margin-bottom: 25px;
+                      border-bottom: 1px solid #334155;
+                      padding-bottom: 15px; }
+
+        .cv-section h2 { color: #38bdf8;
+                         margin-bottom: 10px; }
+
+        .back-btn { display: inline-block;
+                    margin-bottom: 20px;
+                    padding: 8px 16px;
+                    background-color: #475569;
+                    color: white;
+                    text-decoration: none;
+                    border-radius: 4px;
+                    font-size: 14px; }
+
+        .back-btn:hover { background-color: #64748b; }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <div id="myHeader" class="header">
+        <h1 style="color: white;">Project Web Programming</h1>
+
+        <div class="nav-links">
+            <button onclick="switchPage('Main.html')">Home</button>
+            <button onclick="switchPage('PersonalInfo.html')">Profile</button>
+            <button onclick="switchPage('Tools.html')">Tools</button>
+        </div>
+        <hr>
+    </div>
+
+    <!-- Contents -->
+    <div class="content">
+        <div class="cv-container" >
+            <!-- Back navigation link to prevent user from getting stuck -->
+            <a href="PersonalInfo.html" class="back-btn">← Back to Profile</a>
+
+            <!-- Header Block -->
+            <div class="cv-section" style="text-align: center; margin-top: 30px;">
+                <h1 style="margin: 0; font-size: 32px;">HEMENDHRAN A/L SUBRAMANIAM</h1>
+                <p style="color: #94a3b8; margin: 5px 0;">Matric: A25DW0326 | Section: 37</p>
+                <p>Email: hemendhran79@gmail.com | Phone: +6011-11584113</p>
+            </div>
+
+            <!-- Education Section -->
+            <div class="cv-section">
+                <h2>Education</h2>
+                <p><b>Universiti Teknologi Malaysia (UTM)</b></p>
+                <p>Diploma in Computer Science (DSPD) | 2025 – 2027</p>
+                <p>Bachelor of Computer Science (Software Engineering) | 2028 - 2030</p>
+            </div>
+
+            <!-- Technical Skills Section -->
+            <div class="cv-section">
+                <h2>Technical Skills</h2>
+                <ul>
+                    <li><b>Languages:</b> C++, Python, Luau (Roblox ecosystem), HTML, CSS, JavaScript</li>
+                    <li><b>Frameworks & Tools:</b> Roblox Studio, Visual Studio Code</li>
+                </ul>
+            </div>
+
+            <!-- Projects Section -->
+            <div class="cv-section">
+                <h2>Key Projects</h2>
+                <p><b>Skyblock Game</b></p>
+                <ul>
+                    <li>Mastered Luau programming to build multiplayer economies and combat mechanics.</li>
+                    <li>Engineered a custom Minecraft-style chunk loading system for high rendering performance.</li>
+                </ul>
+
+                <p><b>Low-Level Data Structures (C++)</b></p>
+                <ul>
+                    <li><b>Pyctring:</b> Developed a custom high performance string data structure.</li>
+                    <li><b>Pyvector:</b> Developed a custom high performance dynamic array data structure.</li>
+                </ul>
+
+                <p><b>Automation Scripts (Python)</b></p>
+                <ul>
+                    <li><b>Batch_Compressor:</b> A script that compresses pdf and image in file systems.</li>
+                    <li><b>Vectorize_Raster_Pdf:</b> A script that converts rasterized handwriting to vector strokes.</li>
+                </ul>
+            </div>
+
+            <!-- Interests Section -->
+            <div class="cv-section" style="border-bottom: none;">
+                <h2>Interests</h2>
+                <p>Game Engineering, Systems Architecture, High-Performance Computing, Web UI Optimization.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/functions.js"></script>
+</body>
+</html>
